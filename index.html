@@ -1,0 +1,2097 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SOROSH STORE | فروشگاه خدمات دیجیتال</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --bg:#070707;
+    --card:#111111;
+    --card2:#161616;
+    --gold:#d4af37;
+    --gold2:#f4d77b;
+    --text:#f5f5f5;
+    --muted:#a7a7a7;
+    --border:rgba(212,175,55,.18);
+    --green:#20c997;
+    --red:#ff5b5b;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:"Vazirmatn",Tahoma,sans-serif;
+    background:
+        radial-gradient(circle at 10% 10%,rgba(212,175,55,.08),transparent 25%),
+        radial-gradient(circle at 90% 20%,rgba(255,255,255,.04),transparent 25%),
+        var(--bg);
+    color:var(--text);
+    line-height:1.8;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+button,
+input,
+textarea,
+select{
+    font-family:inherit;
+}
+
+.container{
+    width:min(1180px,92%);
+    margin:auto;
+}
+
+section{
+    padding:90px 0;
+}
+
+/* HEADER */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:rgba(7,7,7,.84);
+    backdrop-filter:blur(18px);
+    border-bottom:1px solid rgba(212,175,55,.15);
+}
+
+.nav{
+    min-height:82px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+}
+
+.logo-img{
+    width:190px;
+    height:65px;
+    object-fit:contain;
+    display:block;
+}
+
+.menu{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.menu a{
+    color:#ddd;
+    font-size:14px;
+    font-weight:700;
+    transition:.3s;
+}
+
+.menu a:hover{
+    color:var(--gold2);
+}
+
+.btn{
+    border:none;
+    cursor:pointer;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    padding:13px 22px;
+    border-radius:14px;
+    font-weight:800;
+    transition:.3s;
+}
+
+.btn-gold{
+    color:#111;
+    background:linear-gradient(135deg,var(--gold),var(--gold2));
+    box-shadow:0 10px 35px rgba(212,175,55,.18);
+}
+
+.btn-gold:hover{
+    transform:translateY(-3px);
+    box-shadow:0 15px 45px rgba(212,175,55,.28);
+}
+
+.btn-dark{
+    background:#171717;
+    color:white;
+    border:1px solid var(--border);
+}
+
+.btn-dark:hover{
+    border-color:var(--gold);
+    transform:translateY(-3px);
+}
+
+/* HERO */
+
+.hero{
+    min-height:calc(100vh - 82px);
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    align-items:center;
+    gap:70px;
+}
+
+.badge{
+    display:inline-flex;
+    padding:8px 16px;
+    border:1px solid var(--border);
+    background:rgba(212,175,55,.06);
+    color:var(--gold2);
+    border-radius:50px;
+    font-weight:700;
+    font-size:14px;
+}
+
+.hero h1{
+    font-size:clamp(42px,6vw,72px);
+    line-height:1.25;
+    margin:22px 0;
+    font-weight:900;
+}
+
+.gold{
+    background:linear-gradient(135deg,var(--gold),#fff1a8,var(--gold));
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+}
+
+.hero p{
+    color:var(--muted);
+    font-size:17px;
+    max-width:650px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.hero-logo-card{
+    position:relative;
+    padding:25px;
+    border:1px solid var(--border);
+    background:linear-gradient(145deg,#121212,#080808);
+    border-radius:30px;
+    box-shadow:0 25px 80px rgba(0,0,0,.5);
+    animation:float 5s ease-in-out infinite;
+}
+
+.hero-logo-card img{
+    width:100%;
+    border-radius:22px;
+    display:block;
+}
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-10px);
+    }
+}
+
+/* SECTION TITLE */
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title span{
+    color:var(--gold);
+    font-weight:800;
+    font-size:14px;
+}
+
+.section-title h2{
+    font-size:clamp(28px,4vw,43px);
+    margin-top:8px;
+}
+
+/* CARDS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:24px;
+}
+
+.card{
+    background:
+        linear-gradient(145deg,rgba(255,255,255,.04),rgba(255,255,255,.015));
+    border:1px solid var(--border);
+    border-radius:25px;
+    padding:22px;
+    transition:.35s;
+    overflow:hidden;
+}
+
+.card:hover{
+    transform:translateY(-7px);
+    border-color:rgba(212,175,55,.45);
+    box-shadow:0 20px 55px rgba(0,0,0,.35);
+}
+
+.card-image{
+    width:100%;
+    aspect-ratio:16/9;
+    object-fit:cover;
+    border-radius:18px;
+    display:block;
+    margin-bottom:20px;
+}
+
+.card h3{
+    font-size:22px;
+    margin-bottom:8px;
+}
+
+.card p{
+    color:var(--muted);
+    margin-bottom:15px;
+}
+
+.price{
+    color:var(--gold2);
+    font-size:19px;
+    font-weight:900;
+    margin-bottom:18px;
+}
+
+.small-note{
+    color:#888;
+    font-size:13px;
+}
+
+/* PRODUCTS */
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:24px;
+}
+
+/* CALCULATOR */
+
+.calculator{
+    max-width:700px;
+    margin:auto;
+    background:linear-gradient(145deg,#141414,#0c0c0c);
+    border:1px solid var(--border);
+    border-radius:28px;
+    padding:30px;
+}
+
+.field{
+    margin-bottom:20px;
+}
+
+.field label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:700;
+}
+
+.field input,
+.field select,
+.review-form input,
+.review-form textarea{
+    width:100%;
+    background:#090909;
+    color:white;
+    border:1px solid #292929;
+    outline:none;
+    padding:14px 16px;
+    border-radius:14px;
+    font-size:15px;
+    transition:.3s;
+}
+
+.field input:focus,
+.field select:focus,
+.review-form input:focus,
+.review-form textarea:focus{
+    border-color:var(--gold);
+    box-shadow:0 0 0 3px rgba(212,175,55,.08);
+}
+
+.result{
+    text-align:center;
+    padding:25px;
+    margin:20px 0;
+    border-radius:20px;
+    background:rgba(212,175,55,.07);
+    border:1px solid var(--border);
+}
+
+.result h3{
+    color:var(--gold2);
+    font-size:30px;
+}
+
+/* PORTFOLIO */
+
+.portfolio-grid{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:18px;
+}
+
+.portfolio-item{
+    overflow:hidden;
+    border-radius:20px;
+    border:1px solid var(--border);
+    cursor:pointer;
+    background:#111;
+}
+
+.portfolio-item img{
+    width:100%;
+    aspect-ratio:16/10;
+    object-fit:cover;
+    display:block;
+    transition:.4s;
+}
+
+.portfolio-item:hover img{
+    transform:scale(1.06);
+}
+
+/* REVIEWS */
+
+.rating-summary{
+    text-align:center;
+    margin-bottom:35px;
+    padding:30px;
+    border:1px solid var(--border);
+    border-radius:25px;
+    background:#101010;
+}
+
+.rating-number{
+    font-size:48px;
+    font-weight:900;
+    color:var(--gold2);
+}
+
+.stars{
+    color:#f5c542;
+    letter-spacing:2px;
+    font-size:21px;
+}
+
+.review-grid{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:20px;
+}
+
+.review-card{
+    background:#111;
+    border:1px solid var(--border);
+    border-radius:22px;
+    padding:22px;
+}
+
+.review-card h3{
+    margin-bottom:5px;
+}
+
+.review-card p{
+    color:#bbb;
+    margin-top:10px;
+}
+
+.review-form{
+    margin-top:35px;
+    padding:28px;
+    border:1px solid var(--border);
+    border-radius:25px;
+    background:#101010;
+}
+
+.review-form textarea{
+    min-height:130px;
+    resize:vertical;
+}
+
+.required{
+    color:#ff6b6b;
+}
+
+.review-error{
+    color:#ff7777;
+    margin-top:15px;
+    display:none;
+}
+
+.review-success{
+    color:#38d39f;
+    margin-top:15px;
+    display:none;
+}
+
+.star-select{
+    display:flex;
+    direction:rtl;
+    gap:5px;
+    margin:10px 0 20px;
+}
+
+.star-select input{
+    display:none;
+}
+
+.star-select label{
+    cursor:pointer;
+    font-size:32px;
+    color:#555;
+    transition:.2s;
+}
+
+.star-select label:hover,
+.star-select label:hover ~ label,
+.star-select input:checked ~ label{
+    color:#f5c542;
+}
+
+/* FAQ */
+
+.faq{
+    max-width:850px;
+    margin:auto;
+}
+
+.faq-item{
+    border:1px solid var(--border);
+    background:#111;
+    border-radius:18px;
+    margin-bottom:12px;
+    overflow:hidden;
+}
+
+.faq-question{
+    width:100%;
+    border:none;
+    background:none;
+    color:white;
+    padding:20px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:800;
+    text-align:right;
+}
+
+.faq-icon{
+    color:var(--gold);
+    font-size:25px;
+    transition:.3s;
+}
+
+.faq-answer{
+    max-height:0;
+    overflow:hidden;
+    transition:max-height .35s ease,padding .35s ease;
+    color:#aaa;
+    padding:0 20px;
+}
+
+.faq-item.active .faq-answer{
+    max-height:300px;
+    padding:0 20px 20px;
+}
+
+.faq-item.active .faq-icon{
+    transform:rotate(45deg);
+}
+
+/* RULES */
+
+.rules{
+    background:#101010;
+    border:1px solid var(--border);
+    border-radius:25px;
+    padding:30px;
+}
+
+.rules li{
+    margin-bottom:12px;
+    color:#c5c5c5;
+}
+
+.warning{
+    margin-top:20px;
+    padding:18px;
+    border-radius:15px;
+    background:rgba(255,91,91,.08);
+    border:1px solid rgba(255,91,91,.2);
+    color:#ff9b9b;
+}
+
+/* SUPPORT */
+
+.support-box{
+    text-align:center;
+    padding:45px 25px;
+    background:linear-gradient(145deg,#141414,#0b0b0b);
+    border:1px solid var(--border);
+    border-radius:28px;
+}
+
+.support-box p{
+    color:#aaa;
+    margin:15px 0 25px;
+}
+
+.support-buttons{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+/* FOOTER */
+
+footer{
+    border-top:1px solid var(--border);
+    padding:45px 0;
+    text-align:center;
+    background:#050505;
+}
+
+footer h2{
+    color:var(--gold2);
+}
+
+footer p{
+    color:#777;
+    margin-top:8px;
+}
+
+/* MODAL */
+
+.modal{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.88);
+    z-index:2000;
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+}
+
+.modal.active{
+    display:flex;
+}
+
+.modal img{
+    max-width:95%;
+    max-height:90vh;
+    border-radius:20px;
+}
+
+.modal-close{
+    position:absolute;
+    top:20px;
+    left:25px;
+    font-size:35px;
+    color:white;
+    cursor:pointer;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+    .menu{
+        display:none;
+    }
+
+    .hero{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    .hero p{
+        margin:auto;
+    }
+
+    .hero-buttons{
+        justify-content:center;
+    }
+
+    .cards,
+    .products{
+        grid-template-columns:1fr;
+    }
+
+    .review-grid{
+        grid-template-columns:1fr;
+    }
+
+    .portfolio-grid{
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+}
+
+@media(max-width:550px){
+
+    .nav{
+        min-height:70px;
+    }
+
+    .logo-img{
+        width:145px;
+        height:55px;
+    }
+
+    header .btn{
+        padding:10px 13px;
+        font-size:12px;
+    }
+
+    section{
+        padding:65px 0;
+    }
+
+    .hero h1{
+        font-size:40px;
+    }
+
+    .portfolio-grid{
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        gap:10px;
+    }
+
+    .portfolio-item{
+        border-radius:14px;
+    }
+
+    .calculator{
+        padding:20px;
+    }
+
+    .review-form{
+        padding:20px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<div class="container nav">
+
+<a href="#home">
+<img
+class="logo-img"
+src="https://uploadkon.ir/uploads/ecaa09_26file-000000009dd4822f8d41c8ea87f909c9.png"
+alt="SOROSH STORE">
+</a>
+
+<nav class="menu">
+
+<a href="#services">خدمات</a>
+<a href="#products">محصولات</a>
+<a href="#calculator">محاسبه قیمت</a>
+<a href="#portfolio">نمونه‌کارها</a>
+<a href="#reviews">نظرات</a>
+<a href="#faq">سؤالات متداول</a>
+
+</nav>
+
+<a
+class="btn btn-gold"
+href="https://digiform.ir/soroshstore">
+ثبت سفارش
+</a>
+
+</div>
+
+</header>
+
+
+<main>
+
+<!-- HERO -->
+
+<section id="home">
+
+<div class="container hero">
+
+<div>
+
+<span class="badge">🔥 فروشگاه دیجیتال SOROSH STORE</span>
+
+<h1>
+خدمات حرفه‌ای
+<br>
+<span class="gold">دیجیتال و طراحی</span>
+</h1>
+
+<p>
+ارائه خدمات دیجیتال، طراحی پروفایل و بنر،
+تبلیغات، محصولات نرم‌افزاری و دوره‌های آموزشی
+با پشتیبانی مستقیم.
+</p>
+
+<div class="hero-buttons">
+
+<a
+class="btn btn-gold"
+href="#services">
+مشاهده خدمات
+</a>
+
+<a
+class="btn btn-dark"
+href="https://ble.ir/Mr_sorosh">
+💬 پشتیبانی بله
+</a>
+
+</div>
+
+</div>
+
+
+<div class="hero-logo-card">
+
+<img
+src="https://uploadkon.ir/uploads/ecaa09_26file-000000009dd4822f8d41c8ea87f909c9.png"
+alt="SOROSH STORE">
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section id="services">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>خدمات ما</span>
+
+<h2>خدمات دیجیتال حرفه‌ای</h2>
+
+</div>
+
+
+<div class="cards">
+
+<!-- EITA -->
+
+<div class="card">
+
+<img
+class="card-image"
+src="https://uploadkon.ir/uploads/a1eb08_2666709788-1052-l-2048.jpg"
+alt="عضوگیری ایتا">
+
+<h3>🟠 عضوگیری ایتا</h3>
+
+<p>
+عضوگیری کانال ایتا از
+۱۵۰ تا ۴۰۰ عضو.
+</p>
+
+<div class="price">
+۲۴٬۰۰۰ تومان به ازای هر ۱۵۰ عضو
+</div>
+
+<p class="small-note">
+مثلاً ۳۰۰ عضو = ۴۸٬۰۰۰ تومان
+</p>
+
+<a
+class="btn btn-gold"
+href="https://digiform.ir/soroshstore">
+ثبت سفارش
+</a>
+
+</div>
+
+
+<!-- BALE -->
+
+<div class="card">
+
+<img
+class="card-image"
+src="https://uploadkon.ir/uploads/981a08_2626ges-2-.jpg"
+alt="عضوگیری بله">
+
+<h3>🟢 عضوگیری بله</h3>
+
+<p>
+عضوگیری کانال بله از
+۱۵۰ تا ۵۰۰ عضو.
+</p>
+
+<div class="price">
+۲۶٬۰۰۰ تومان به ازای هر ۱۵۰ عضو
+</div>
+
+<p class="small-note">
+مثلاً ۳۰۰ عضو = ۵۲٬۰۰۰ تومان
+</p>
+
+<a
+class="btn btn-gold"
+href="https://digiform.ir/soroshstore">
+ثبت سفارش
+</a>
+
+</div>
+
+
+<!-- EDIT -->
+
+<div class="card">
+
+<h3>🎨 ادیت پروفایل</h3>
+
+<p>
+ساخت ادیت پروفایل با متن دلخواه،
+پس‌زمینه دلخواه و طراحی اختصاصی.
+</p>
+
+<div class="price">
+۳۰٬۰۰۰ تومان
+</div>
+
+<p class="small-note">
+۵۰٪ تخفیف
+</p>
+
+<a
+class="btn btn-gold"
+href="https://digiform.ir/soroshstore">
+سفارش ادیت
+</a>
+
+</div>
+
+
+<!-- BANNER -->
+
+<div class="card">
+
+<h3>🖼️ بنر تبلیغاتی</h3>
+
+<p>
+طراحی تصویر تبلیغاتی حرفه‌ای
+در قالب 16:9.
+</p>
+
+<div class="price">
+۵۰۰٬۰۰۰ تا ۱٬۳۰۰٬۰۰۰ تومان
+</div>
+
+<a
+class="btn btn-gold"
+href="https://digiform.ir/soroshstore">
+ثبت سفارش
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PRODUCTS -->
+
+<section id="products">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>محصولات</span>
+
+<h2>محصولات و دوره‌های آموزشی</h2>
+
+</div>
+
+
+<div class="products">
+
+
+<!-- SMS BOMBER -->
+
+<div class="card">
+
+<img
+class="card-image"
+src="https://uploadkon.ir/uploads/f9f308_26sms-bomber.jpg"
+alt="SMS Bomber">
+
+<h3>📱 SMS Bomber</h3>
+
+<p>
+اپلیکیشن سرگرمی و آزمایشی.
+استفاده از آن فقط در چارچوب قوانین و
+با رضایت افراد مجاز است.
+</p>
+
+<div class="price">
+۵۰٬۰۰۰ تا ۱۵۰٬۰۰۰ تومان
+</div>
+
+<a
+class="btn btn-gold"
+href="https://digiform.ir/soroshstore">
+خرید
+</a>
+
+</div>
+
+
+<!-- PROFILE COURSE -->
+
+<div class="card">
+
+<img
+class="card-image"
+src="https://uploadkon.ir/uploads/b0bc08_26images-2-.jpg"
+alt="دوره ساخت پروفایل و ادیت">
+
+<h3>🎓 دوره ساخت پروفایل و ادیت</h3>
+
+<p>
+آموزش ویدیویی ساخت پروفایل حرفه‌ای
+و انجام ادیت‌های جذاب، همراه با
+اپلیکیشن گوشی، فونت و بک‌گراند.
+</p>
+
+<div class="price">
+۳۵۰٬۰۰۰ تومان
+</div>
+
+<a
+class="btn btn-gold"
+href="https://digiform.ir/soroshstore">
+ثبت سفارش
+</a>
+
+</div>
+
+
+<!-- WEBSITE COURSE -->
+
+<div class="card">
+
+<img
+class="card-image"
+src="https://uploadkon.ir/uploads/81fa09_26InShot-20260809-171526199.jpg"
+alt="دوره ساخت سایت بدون برنامه نویسی">
+
+<h3>🌐 دوره ساخت سایت بدون برنامه‌نویسی</h3>
+
+<p>
+پکیج آموزشی کامل به همراه
+ویدیوهای آموزشی برای ساخت سایت
+بدون نیاز به برنامه‌نویسی.
+</p>
+
+<div class="price">
+۵۸۰٬۰۰۰ تومان
+</div>
+
+<p class="small-note">
+🏷️ قیمت تخفیف‌خورده
+</p>
+
+<a
+class="btn btn-gold"
+href="https://digiform.ir/soroshstore">
+خرید دوره
+</a>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CALCULATOR -->
+
+<section id="calculator">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>محاسبه قیمت</span>
+
+<h2>🧮 محاسبه‌گر عضوگیری</h2>
+
+</div>
+
+
+<div class="calculator">
+
+
+<div class="field">
+
+<label for="service">
+انتخاب پیام‌رسان
+</label>
+
+<select id="service">
+
+<option value="eitaa">
+🟠 ایتا — ۲۴٬۰۰۰ تومان / ۱۵۰ عضو
+</option>
+
+<option value="bale">
+🟢 بله — ۲۶٬۰۰۰ تومان / ۱۵۰ عضو
+</option>
+
+</select>
+
+</div>
+
+
+<div class="field">
+
+<label for="members">
+تعداد عضو
+</label>
+
+<input
+id="members"
+type="number"
+min="150"
+placeholder="مثلاً ۲۳۵"
+inputmode="numeric">
+
+</div>
+
+
+<div class="result">
+
+<p>قیمت تقریبی سفارش:</p>
+
+<h3 id="calculatedPrice">
+-
+</h3>
+
+<p
+id="calculatorNote"
+class="small-note">
+حداقل تعداد سفارش ۱۵۰ عضو است.
+</p>
+
+</div>
+
+
+<a
+id="calculatorOrder"
+class="btn btn-gold"
+href="https://digiform.ir/soroshstore">
+ثبت سفارش
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PORTFOLIO -->
+
+<section id="portfolio">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>نمونه کارها</span>
+
+<h2>نمونه ادیت‌های SOROSH STORE</h2>
+
+</div>
+
+
+<div class="portfolio-grid">
+
+
+<div class="portfolio-item">
+<img
+src="https://uploadkon.ir/uploads/ef0414_2620260513-150352.jpg"
+alt="نمونه ادیت"
+onclick="openModal(this.src)">
+</div>
+
+<div class="portfolio-item">
+<img
+src="https://uploadkon.ir/uploads/1ec514_2620260513-182639.jpg"
+alt="نمونه ادیت"
+onclick="openModal(this.src)">
+</div>
+
+<div class="portfolio-item">
+<img
+src="https://uploadkon.ir/uploads/09b414_2620260513-145446.jpg"
+alt="نمونه ادیت"
+onclick="openModal(this.src)">
+</div>
+
+<div class="portfolio-item">
+<img
+src="https://uploadkon.ir/uploads/8c7b14_2620260513-144601.jpg"
+alt="نمونه ادیت"
+onclick="openModal(this.src)">
+</div>
+
+<div class="portfolio-item">
+<img
+src="https://uploadkon.ir/uploads/8c7b14_2620260513-182140.jpg"
+alt="نمونه ادیت"
+onclick="openModal(this.src)">
+</div>
+
+<div class="portfolio-item">
+<img
+src="https://uploadkon.ir/uploads/9d0814_2620260513-183851.jpg"
+alt="نمونه ادیت"
+onclick="openModal(this.src)">
+</div>
+
+<div class="portfolio-item">
+<img
+src="https://uploadkon.ir/uploads/400714_2620260513-183247.jpg"
+alt="نمونه ادیت"
+onclick="openModal(this.src)">
+</div>
+
+<div class="portfolio-item">
+<img
+src="https://uploadkon.ir/uploads/8fb514_2620260513-145811.jpg"
+alt="نمونه ادیت"
+onclick="openModal(this.src)">
+</div>
+
+<div class="portfolio-item">
+<img
+src="https://uploadkon.ir/uploads/ef0414_2620260513-143208-2.jpg"
+alt="نمونه ادیت"
+onclick="openModal(this.src)">
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- REVIEWS -->
+
+<section id="reviews">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>نظرات</span>
+
+<h2>⭐ تجربه کاربران</h2>
+
+</div>
+
+
+<div class="rating-summary">
+
+<div class="rating-number">
+4.8
+</div>
+
+<div class="stars">
+★★★★★
+</div>
+
+<p class="small-note">
+نمونه نظرات نمایش داده‌شده در سایت
+</p>
+
+</div>
+
+
+<div class="review-grid">
+
+
+<div class="review-card">
+
+<h3>علی</h3>
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+خدمات سریع و پشتیبانی خوب بود.
+</p>
+
+</div>
+
+
+<div class="review-card">
+
+<h3>محمد</h3>
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+طراحی تمیز و حرفه‌ای انجام شد.
+</p>
+
+</div>
+
+
+<div class="review-card">
+
+<h3>رضا</h3>
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+قیمت مناسب و کیفیت خوب بود.
+</p>
+
+</div>
+
+
+<div class="review-card">
+
+<h3>امیرعباس</h3>
+
+<div class="stars">
+★★★★☆
+</div>
+
+<p>
+خدمات خوب بود و سفارش انجام شد.
+</p>
+
+</div>
+
+
+<div class="review-card">
+
+<h3>(..)</h3>
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+تجربه خوبی از سفارش داشتم.
+</p>
+
+</div>
+
+
+<div class="review-card">
+
+<h3>آیدا</h3>
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+پشتیبانی و کیفیت کار خوب بود.
+</p>
+
+</div>
+
+
+</div>
+
+
+<!-- ADD REVIEW -->
+
+<div class="review-form">
+
+<h2>✍️ افزودن نظر</h2>
+
+<p class="small-note">
+برای ارسال نظر، تکمیل تمام موارد الزامی است.
+</p>
+
+<br>
+
+
+<div class="field">
+
+<label>
+نام <span class="required">*</span>
+</label>
+
+<input
+id="reviewName"
+type="text"
+placeholder="نام شما">
+
+</div>
+
+
+<div class="field">
+
+<label>
+شماره تلفن <span class="required">*</span>
+</label>
+
+<input
+id="reviewPhone"
+type="tel"
+maxlength="11"
+placeholder="مثلاً 09123456789"
+inputmode="numeric">
+
+</div>
+
+
+<div class="field">
+
+<label>
+امتیاز <span class="required">*</span>
+</label>
+
+
+<div class="star-select">
+
+<input
+type="radio"
+id="star5"
+name="rating"
+value="5">
+
+<label for="star5">★</label>
+
+
+<input
+type="radio"
+id="star4"
+name="rating"
+value="4">
+
+<label for="star4">★</label>
+
+
+<input
+type="radio"
+id="star3"
+name="rating"
+value="3">
+
+<label for="star3">★</label>
+
+
+<input
+type="radio"
+id="star2"
+name="rating"
+value="2">
+
+<label for="star2">★</label>
+
+
+<input
+type="radio"
+id="star1"
+name="rating"
+value="1">
+
+<label for="star1">★</label>
+
+</div>
+
+</div>
+
+
+<div class="field">
+
+<label>
+نظر شما <span class="required">*</span>
+</label>
+
+<textarea
+id="reviewText"
+placeholder="نظر خود را بنویسید..."></textarea>
+
+</div>
+
+
+<button
+type="button"
+class="btn btn-gold"
+onclick="submitReview()">
+ارسال نظر
+</button>
+
+
+<p
+id="reviewError"
+class="review-error">
+</p>
+
+<p
+id="reviewSuccess"
+class="review-success">
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- RULES -->
+
+<section>
+
+<div class="container">
+
+<div class="section-title">
+
+<span>قوانین</span>
+
+<h2>قوانین و شرایط استفاده</h2>
+
+</div>
+
+
+<div class="rules">
+
+<ul>
+
+<li>
+ثبت سفارش به معنی مطالعه و پذیرش قوانین فروشگاه است.
+</li>
+
+<li>
+اطلاعاتی که هنگام سفارش وارد می‌کنید باید صحیح باشد.
+</li>
+
+<li>
+زمان انجام خدمات بر اساس نوع سرویس و شرایط سفارش متفاوت است.
+</li>
+
+<li>
+خدمات عضوگیری فقط در چارچوب قوانین پلتفرم مربوطه ارائه می‌شوند.
+</li>
+
+<li>
+استفاده از محصولات نرم‌افزاری برای فعالیت غیرقانونی، مزاحمت،
+آزار یا آسیب به دیگران ممنوع است.
+</li>
+
+<li>
+محصولات آموزشی صرفاً برای یادگیری و استفاده قانونی ارائه می‌شوند.
+</li>
+
+<li>
+خریدار مسئول نحوه استفاده از محصول خریداری‌شده است.
+</li>
+
+<li>
+درخواست‌هایی که ماهیت غیرقانونی یا آسیب‌رسان داشته باشند پذیرفته نمی‌شوند.
+</li>
+
+</ul>
+
+
+<div class="warning">
+
+⚠️ استفاده نادرست از هر محصول یا خدمت می‌تواند طبق قوانین
+کشور محل استفاده، مسئولیت قانونی برای استفاده‌کننده ایجاد کند.
+فروشگاه برای استفاده خارج از قوانین، مسئولیتی نمی‌پذیرد.
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FAQ -->
+
+<section id="faq">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>FAQ</span>
+
+<h2>سؤالات متداول</h2>
+
+</div>
+
+
+<div class="faq">
+
+
+<div class="faq-item">
+
+<button
+class="faq-question"
+onclick="toggleFaq(this)">
+
+<span>❓ چطور سفارش ثبت کنم؟</span>
+
+<span class="faq-icon">+</span>
+
+</button>
+
+<div class="faq-answer">
+
+<p>
+روی دکمه «ثبت سفارش» بزنید و فرم سفارش را تکمیل کنید.
+پس از دریافت درخواست، برای هماهنگی با شما تماس گرفته می‌شود.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="faq-item">
+
+<button
+class="faq-question"
+onclick="toggleFaq(this)">
+
+<span>❓ قیمت عضوگیری چگونه محاسبه می‌شود؟</span>
+
+<span class="faq-icon">+</span>
+
+</button>
+
+<div class="faq-answer">
+
+<p>
+قیمت بر اساس تعداد واقعی اعضای درخواستی محاسبه می‌شود.
+برای ایتا هر ۱۵۰ عضو ۲۴ هزار تومان و برای بله هر ۱۵۰ عضو
+۲۶ هزار تومان است. محاسبه‌گر سایت نیز قیمت تقریبی تعداد دلخواه
+را نمایش می‌دهد.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="faq-item">
+
+<button
+class="faq-question"
+onclick="toggleFaq(this)">
+
+<span>❓ زمان انجام سفارش چقدر است؟</span>
+
+<span class="faq-icon">+</span>
+
+</button>
+
+<div class="faq-answer">
+
+<p>
+زمان انجام سفارش به نوع سرویس بستگی دارد.
+برای بله حدود ۱۰ دقیقه تا یک روز و برای ایتا حدود ۶ ساعت تا دو روز
+در نظر گرفته می‌شود.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="faq-item">
+
+<button
+class="faq-question"
+onclick="toggleFaq(this)">
+
+<span>❓ پشتیبانی از چه طریقی انجام می‌شود؟</span>
+
+<span class="faq-icon">+</span>
+
+</button>
+
+<div class="faq-answer">
+
+<p>
+برای پشتیبانی می‌توانید از طریق پیام‌رسان بله با آیدی
+Mr_sorosh در ارتباط باشید.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="faq-item">
+
+<button
+class="faq-question"
+onclick="toggleFaq(this)">
+
+<span>❓ دوره ساخت سایت برای چه کسانی مناسب است؟</span>
+
+<span class="faq-icon">+</span>
+
+</button>
+
+<div class="faq-answer">
+
+<p>
+این دوره برای افرادی طراحی شده که می‌خواهند بدون برنامه‌نویسی
+ساخت سایت را یاد بگیرند و از طریق آموزش‌های ویدیویی قدم‌به‌قدم پیش بروند.
+</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- SUPPORT -->
+
+<section id="support">
+
+<div class="container">
+
+<div class="support-box">
+
+<h2>💬 پشتیبانی SOROSH STORE</h2>
+
+<p>
+برای هماهنگی سفارش، دریافت اطلاعات بیشتر یا پرسش درباره خدمات
+با پشتیبانی در ارتباط باشید.
+</p>
+
+
+<div class="support-buttons">
+
+<a
+class="btn btn-gold"
+href="https://ble.ir/Mr_sorosh">
+ورود به بله
+</a>
+
+
+<a
+class="btn btn-dark"
+href="https://digiform.ir/soroshstore">
+فرم ثبت سفارش
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="container">
+
+<h2>SOROSH STORE</h2>
+
+<p>
+فروشگاه خدمات دیجیتال، طراحی و آموزش
+</p>
+
+<p>
+© تمامی حقوق محفوظ است
+</p>
+
+</div>
+
+</footer>
+
+
+<!-- IMAGE MODAL -->
+
+<div
+id="imageModal"
+class="modal"
+onclick="closeModal()">
+
+<span class="modal-close">×</span>
+
+<img
+id="modalImage"
+src=""
+alt="نمایش نمونه کار">
+
+</div>
+
+
+<script>
+
+/* PRICE CALCULATOR */
+
+const serviceSelect =
+document.getElementById("service");
+
+const membersInput =
+document.getElementById("members");
+
+const priceOutput =
+document.getElementById("calculatedPrice");
+
+const calculatorNote =
+document.getElementById("calculatorNote");
+
+
+function calculatePrice(){
+
+    const count =
+        Number(membersInput.value);
+
+    const service =
+        serviceSelect.value;
+
+    let rate = 0;
+    let max = 0;
+
+    if(service === "eitaa"){
+        rate = 24000;
+        max = 400;
+    }else{
+        rate = 26000;
+        max = 500;
+    }
+
+    if(!count){
+
+        priceOutput.textContent = "-";
+
+        calculatorNote.textContent =
+            "حداقل تعداد سفارش ۱۵۰ عضو است.";
+
+        return;
+    }
+
+    if(count < 150){
+
+        priceOutput.textContent =
+            "حداقل ۱۵۰ عضو";
+
+        calculatorNote.textContent =
+            "تعداد واردشده کمتر از حداقل سفارش است.";
+
+        return;
+    }
+
+    if(count > max){
+
+        priceOutput.textContent =
+            "بیش از حد مجاز";
+
+        calculatorNote.textContent =
+            "حداکثر سفارش این سرویس " +
+            max.toLocaleString("fa-IR") +
+            " عضو است.";
+
+        return;
+    }
+
+    /*
+       قیمت متناسب با تعداد واقعی اعضا
+       مثال:
+       150 عضو = 24,000
+       300 عضو = 48,000
+    */
+
+    const result =
+        Math.round((count / 150) * rate);
+
+    priceOutput.textContent =
+        result.toLocaleString("fa-IR") +
+        " تومان";
+
+    calculatorNote.textContent =
+        count.toLocaleString("fa-IR") +
+        " عضو";
+
+}
+
+
+membersInput.addEventListener(
+    "input",
+    calculatePrice
+);
+
+serviceSelect.addEventListener(
+    "change",
+    calculatePrice
+);
+
+
+/* REVIEW FORM */
+
+function submitReview(){
+
+    const name =
+        document.getElementById("reviewName").value.trim();
+
+    const phone =
+        document.getElementById("reviewPhone").value.trim();
+
+    const text =
+        document.getElementById("reviewText").value.trim();
+
+    const rating =
+        document.querySelector(
+            'input[name="rating"]:checked'
+        );
+
+    const error =
+        document.getElementById("reviewError");
+
+    const success =
+        document.getElementById("reviewSuccess");
+
+
+    error.style.display = "none";
+    success.style.display = "none";
+
+
+    if(!name){
+
+        error.textContent =
+            "❌ لطفاً نام خود را وارد کنید.";
+
+        error.style.display = "block";
+
+        return;
+    }
+
+
+    if(!/^\d{11}$/.test(phone)){
+
+        error.textContent =
+            "❌ شماره تلفن باید دقیقاً ۱۱ رقم باشد.";
+
+        error.style.display = "block";
+
+        return;
+    }
+
+
+    if(!rating){
+
+        error.textContent =
+            "❌ لطفاً امتیاز خود را با انتخاب ستاره مشخص کنید.";
+
+        error.style.display = "block";
+
+        return;
+    }
+
+
+    if(!text){
+
+        error.textContent =
+            "❌ لطفاً متن نظر خود را وارد کنید.";
+
+        error.style.display = "block";
+
+        return;
+    }
+
+
+    success.textContent =
+        "✅ نظر شما دریافت شد و پس از بررسی پشتیبانی نمایش داده خواهد شد.";
+
+    success.style.display = "block";
+
+
+    document.getElementById("reviewName").value = "";
+    document.getElementById("reviewPhone").value = "";
+    document.getElementById("reviewText").value = "";
+
+    document
+        .querySelectorAll('input[name="rating"]')
+        .forEach(input => input.checked = false);
+
+}
+
+
+/* FAQ */
+
+function toggleFaq(button){
+
+    const current =
+        button.parentElement;
+
+    document
+        .querySelectorAll(".faq-item")
+        .forEach(item => {
+
+            if(item !== current){
+                item.classList.remove("active");
+            }
+
+        });
+
+    current.classList.toggle("active");
+
+}
+
+
+/* PORTFOLIO MODAL */
+
+function openModal(src){
+
+    const modal =
+        document.getElementById("imageModal");
+
+    const image =
+        document.getElementById("modalImage");
+
+    image.src = src;
+
+    modal.classList.add("active");
+
+}
+
+
+function closeModal(){
+
+    document
+        .getElementById("imageModal")
+        .classList.remove("active");
+
+}
+
+
+document
+    .getElementById("modalImage")
+    .addEventListener("click", function(event){
+
+        event.stopPropagation();
+
+    });
+
+
+/* SCROLL REVEAL */
+
+const observer =
+    new IntersectionObserver(
+        entries => {
+
+            entries.forEach(entry => {
+
+                if(entry.isIntersecting){
+
+                    entry.target.style.opacity = "1";
+                    entry.target.style.transform =
+                        "translateY(0)";
+
+                }
+
+            });
+
+        },
+        {
+            threshold:.08
+        }
+    );
+
+
+document
+    .querySelectorAll(".card,.review-card,.faq-item,.portfolio-item")
+    .forEach(element => {
+
+        element.style.opacity = "0";
+        element.style.transform = "translateY(20px)";
+        element.style.transition =
+            "opacity .6s ease, transform .6s ease";
+
+        observer.observe(element);
+
+    });
+
+</script>
+
+</body>
+</html>
